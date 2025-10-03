@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal - Aliko Dangote University of Science and Technology</title>
+ <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet"  href="css/all.css"/></head>
+</head>
+<body>
+  <!-- 🔹 Navigation Bar -->
+ <nav>
+                <a href="index.html" ><img src="images/kustwudil_logo25_4.png"></a>
+              <div class="nav-links" id="nav-links">
+               <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li ><a href="index.html">HOME</a></li>
+                    <li ><a href="programmes.html">PROGRAMMES</a></li>
+                    <li ><a href="">ACADEMICS</a></li>
+                    <li ><a href=""> JAMB LIST </a></li>
+                    <li ><a href="post-utme.html"> POST-UTME </a></li>
+                    <li ><a href="portal.html">PORTAL LOGIN</a></li>
+                </ul>
+              </div>
+                <i class="fa fa-bars" onclick="showMenu()"></i>
+            </nav>
+           
+  <!-- 🔹 Header -->
+  <header class="site-header">
+    <h1>Student Portal</h1>
+  </header>
+
+  <!-- 🔹 Login Section -->
+  <main class="content">
+    <div class="login-card">
+      <!-- University Name / Logo -->
+      <div class="portal-logo">
+        <!-- If you have an image logo, replace text below with:
+        <img src="images/university-logo.png" alt="ADUSTECH Logo">
+        -->
+        <h2>Aliko Dangote University of Science and Technology</h2>
+      </div>
+
+      <h3>Login</h3>
+      <form class="login-form">
+        <label for="email">Email / Username</label>
+        <input type="text" id="email" name="email" placeholder="Enter your email">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+
+        <button type="submit" class="btn">Login</button>
+
+        <div class="form-links">
+          <a href="#">Forgot Password?</a>
+          <a href="#">Create Account</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- 🔹 Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2025 Aliko Dangote University of Science and Technology | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+<!---------- javascript for menus------->
+          <script>
+   var navlinks= document.getElementById("nav-links");
+
+   function showMenu(){
+      navlinks. style.right="0px";
+   }
+   function hideMenu(){
+      navlinks.style.right="-200px";
+   }
+  </script>
+
+        </script>
+
+
+
+
+
+
+
+
+
+
